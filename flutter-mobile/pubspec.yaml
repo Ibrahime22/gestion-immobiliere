@@ -1,0 +1,47 @@
+name: immobilier_mobile
+description: Application Mobile - Gestion Immobilière
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP & API
+  http: ^1.1.0
+  dio: ^5.3.0
+
+  # State Management
+  provider: ^6.1.0
+
+  # Local Storage
+  shared_preferences: ^2.2.0
+  flutter_secure_storage: ^9.0.0
+
+  # UI
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+  flutter_slidable: ^3.0.0
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+
+  # Forms
+  flutter_form_builder: ^9.1.1
+  form_builder_validators: ^9.1.0
+
+  # Utils
+  intl: ^0.18.1
+  image_picker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
